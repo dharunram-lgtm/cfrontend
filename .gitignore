@@ -22,3 +22,16 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python
+__pycache__/
+*.pyc
+
+# Local log files
+*.log
+api-service/server_output.log
+ai-service/ai_service_output.log
+frontend_output.log
+
+# Node API dependencies
+api-service/node_modules/
